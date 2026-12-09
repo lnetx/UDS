@@ -1,0 +1,32 @@
+# Build output
+bin/
+obj/
+.vs/
+TestResults/
+*.user
+*.suo
+
+# ---------------------------------------------------------------------------
+# Vendor material is deliberately NOT committed:
+#
+#   * The vendor SDK binaries (zlgcan.dll, PCANBasic.dll, vxlapi64.dll, the ETAS
+#     BOA runtime), their headers and manuals are proprietary and may not be
+#     redistributed publicly. Install the vendor driver/runtime locally instead.
+#   * The vendor demo sources were the reference for each adapter, but they are
+#     third-party code as well, so they stay out of this repository.
+#
+# The adapters only need the vendor runtime at run time; see README for the
+# per-vendor placement instructions.
+# ---------------------------------------------------------------------------
+/Vector/
+/pcan/
+/周立功/
+/INCA刷写/
+
+# Keep the vendor supplied PCAN-Basic wrapper only: it lives in src/Uds.Peak/Vendor
+# and is required to compile the PCAN adapter.
+!src/Uds.Peak/Vendor/
+
+# Local agent / editor state
+.commandcode/
+*.swp

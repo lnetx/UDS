@@ -1,0 +1,6 @@
+# Vendor supplied code (PCAN-Basic) is kept verbatim and is excluded from analyzer rules
+# in Uds.Peak.csproj, so everything here only documents the intent.
+root = false
+
+[*.cs]
+generated_code = true

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Uds.Zlg</AssemblyName>
+    <RootNamespace>Uds.Zlg</RootNamespace>
+    <Description>ZLG (周立功) CAN / CAN FD adapter for the UDS library stack, built on zlgcan.dll.</Description>
+    <NoWarn>$(NoWarn);CA1401;CA2101</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Uds.Abstractions\Uds.Abstractions.csproj" />
+    <ProjectReference Include="..\Uds.Vendors\Uds.Vendors.csproj" />
+  </ItemGroup>
+
+</Project>

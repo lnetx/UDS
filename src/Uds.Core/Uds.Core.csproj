@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Uds.Core</AssemblyName>
+    <RootNamespace>Uds</RootNamespace>
+    <Description>ISO 14229 (UDS) client: diagnostic services, session and security handling plus a ready to use flash download sequencer.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Uds.Abstractions\Uds.Abstractions.csproj" />
+  </ItemGroup>
+
+</Project>

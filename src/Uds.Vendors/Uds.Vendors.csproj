@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Uds.Vendors</AssemblyName>
+    <RootNamespace>Uds.Vendors</RootNamespace>
+    <Description>Uniform factory and channel contract over the supported CAN hardware vendors (ZLG, PEAK, Vector, ETAS BOA).</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Uds.Abstractions\Uds.Abstractions.csproj" />
+  </ItemGroup>
+
+</Project>

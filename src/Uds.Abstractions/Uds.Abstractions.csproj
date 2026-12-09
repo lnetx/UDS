@@ -1,0 +1,9 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Uds.Abstractions</AssemblyName>
+    <RootNamespace>Uds</RootNamespace>
+    <Description>CAN frame model, channel abstractions and UDS (ISO 14229) protocol vocabulary shared by the UDS library stack.</Description>
+  </PropertyGroup>
+
+</Project>

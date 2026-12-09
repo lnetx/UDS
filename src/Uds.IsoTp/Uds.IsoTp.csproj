@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Uds.IsoTp</AssemblyName>
+    <RootNamespace>Uds</RootNamespace>
+    <Description>ISO 15765-2 (ISO-TP / DoCAN) segmentation, reassembly and flow control on top of an abstract CAN channel.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Uds.Abstractions\Uds.Abstractions.csproj" />
+  </ItemGroup>
+
+</Project>

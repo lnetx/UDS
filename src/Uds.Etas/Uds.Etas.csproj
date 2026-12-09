@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Uds.Etas</AssemblyName>
+    <RootNamespace>Uds.Etas</RootNamespace>
+    <Description>ETAS BOA / OCI adapter for the UDS library stack, callback driven receive. Requires a 32-bit host process.</Description>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <NoWarn>$(NoWarn);CA1401;CA2101</NoWarn>
+
+    <!--
+      Deliberately AnyCPU: the shipped BOA/OCI runtime is 32-bit only, but this assembly must stay
+      loadable from a 64-bit process so that applications using the other vendors can still reference
+      the shared hosting project. The bitness requirement is enforced at open time by
+      EtasCanChannel, which reports it with an actionable message instead of a BadImageFormatException.
+      An application that actually uses ETAS must be built as x86 (<PlatformTarget>x86</PlatformTarget>).
+    -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Uds.Abstractions\Uds.Abstractions.csproj" />
+    <ProjectReference Include="..\Uds.Vendors\Uds.Vendors.csproj" />
+  </ItemGroup>
+
+</Project>

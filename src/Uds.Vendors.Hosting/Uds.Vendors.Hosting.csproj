@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Uds.Vendors.Hosting</AssemblyName>
+    <RootNamespace>Uds.Vendors.Hosting</RootNamespace>
+    <Description>Single entry point that creates the right vendor adapter and wires it to ISO-TP and the UDS client.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Uds.Abstractions\Uds.Abstractions.csproj" />
+    <ProjectReference Include="..\Uds.IsoTp\Uds.IsoTp.csproj" />
+    <ProjectReference Include="..\Uds.Core\Uds.Core.csproj" />
+    <ProjectReference Include="..\Uds.Vendors\Uds.Vendors.csproj" />
+    <ProjectReference Include="..\Uds.Zlg\Uds.Zlg.csproj" />
+    <ProjectReference Include="..\Uds.Peak\Uds.Peak.csproj" />
+    <ProjectReference Include="..\Uds.Vector\Uds.Vector.csproj" />
+    <ProjectReference Include="..\Uds.Etas\Uds.Etas.csproj" />
+  </ItemGroup>
+
+</Project>

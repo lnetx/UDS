@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Uds.Vector</AssemblyName>
+    <RootNamespace>Uds.Vector</RootNamespace>
+    <Description>Vector XL Driver Library adapter for the UDS library stack, event driven receive.</Description>
+    <NoWarn>$(NoWarn);CA1401;CA2101</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Uds.Abstractions\Uds.Abstractions.csproj" />
+    <ProjectReference Include="..\Uds.Vendors\Uds.Vendors.csproj" />
+  </ItemGroup>
+
+</Project>

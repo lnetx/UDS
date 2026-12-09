@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Uds.Sample</RootNamespace>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Uds.Core\Uds.Core.csproj" />
+    <ProjectReference Include="..\..\src\Uds.IsoTp\Uds.IsoTp.csproj" />
+    <ProjectReference Include="..\..\src\Uds.Abstractions\Uds.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\Uds.Zlg\Uds.Zlg.csproj" />
+    <ProjectReference Include="..\..\src\Uds.Peak\Uds.Peak.csproj" />
+    <ProjectReference Include="..\..\src\Uds.Vector\Uds.Vector.csproj" />
+    <ProjectReference Include="..\..\src\Uds.Etas\Uds.Etas.csproj" />
+    <ProjectReference Include="..\..\src\Uds.Vendors\Uds.Vendors.csproj" />
+    <ProjectReference Include="..\..\src\Uds.Vendors.Hosting\Uds.Vendors.Hosting.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Uds.Peak</AssemblyName>
+    <RootNamespace>Uds.Peak</RootNamespace>
+    <Description>PEAK-System PCAN-Basic adapter for the UDS library stack, event driven receive.</Description>
+    <NoWarn>$(NoWarn);CA1401;CA2101;CA1707;CA1051;CA1815;CA1819;CA1838;CA2263;CA1027;CA1069;CA1711;CA1720;CA1052</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Uds.Abstractions\Uds.Abstractions.csproj" />
+    <ProjectReference Include="..\Uds.Vendors\Uds.Vendors.csproj" />
+  </ItemGroup>
+
+</Project>
